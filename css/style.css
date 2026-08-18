@@ -415,6 +415,77 @@
     color: #ccc;
 }
 
+.language-popup{
+    display: none;
+    position: fixed;
+    width: 280px;
+    background: #fff;
+    color: #333;
+
+    padding: 18px;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+
+    z-index: 9999;
+}
+
+.language-popup.is-open{
+    display: block;
+}
+
+.popup-title{
+    margin-bottom: 10px;
+}
+
+.language-popup-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.language-item{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.language-popup-list li{
+    margin-bottom: 12px;
+}
+
+.language-popup-divider{
+    height: 1px;
+    background: #ddd;
+    margin: 12px 0;
+}
+
+.money{
+    display:flex;
+    justify-content:space-between;
+}
+
+.language-popup-country{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.language-popup a{
+    color: #007185;
+    text-decoration: none;
+}
+
+.icon-country{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.country-link{
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+}
+
 /*  ⑤ ログイン  */
 .login-wrap{
     position: relative;

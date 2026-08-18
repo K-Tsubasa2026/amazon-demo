@@ -137,3 +137,25 @@ categoryList.addEventListener('change', function() {
     const selectedOption = categoryList.options[categoryList.selectedIndex];
     categoryLabel.textContent = selectedOption.textContent;
 });
+
+// ==============================
+// ④言語変更ポップアップの開閉処理
+// ==============================
+
+const languageWrap = document.querySelector('.language-wrap');
+const languagePopup = document.querySelector('.language-popup');
+
+// マウスが乗ったらポップアップを開く
+// header-scroll-viewportのoverflow-y:hiddenでクリップされるため、
+// position:fixedにしてJPボタンの実際の表示位置を基準に座標をセットする
+languageWrap.addEventListener('mouseenter', function() {
+    const rect = languageWrap.getBoundingClientRect();
+    languagePopup.style.top = rect.bottom + 'px';
+    languagePopup.style.right = (window.innerWidth - rect.right) + 'px';
+    languagePopup.classList.add('is-open');
+});
+
+// マウスが外れたらポップアップを閉じる
+languageWrap.addEventListener('mouseleave', function() {
+    languagePopup.classList.remove('is-open');
+});
