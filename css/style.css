@@ -69,6 +69,241 @@
     gap: 4px;
 }
 
+/* ポップアップ本体 */
+.address-popup{
+    display: none;
+
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 350px;
+    background: #fff;
+    color: #333;
+
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+    z-index: 9999;
+    /* header-mainのnowrapを解除 */
+    white-space: normal;
+}
+
+.address-popup.is-open{
+    display: block;
+}
+
+.address-popup-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    background-color: #e7e5e5;
+    border-radius: 8px 8px 0 0;
+}
+
+.address-title{
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.address-popup-body{
+    padding: 10px;
+}
+
+.address-popup-body p{
+    margin-bottom: 10px;
+    font-size: 12px;
+}
+
+.address-login-btn{
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 290px;
+    height: 30px;
+
+    margin: 0 auto 20px;
+
+    background: #ffd814;
+    color: #111;
+
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+
+    border-radius: 30px;
+}
+
+.address-divider{
+    text-align: center;
+    color: #666;
+
+    margin: 20px 0;
+
+    position: relative;
+    font-size: 12px;
+}
+
+.address-divider::before,
+.address-divider::after{
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width:25%;
+    height: 1px;
+
+    background: #ddd;
+}
+
+.address-divider::before{
+    left: 0;
+}
+
+.address-divider::after{
+    right: 0;
+}
+
+.post-form{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.post-form input{
+    width: 80px;
+    height: 30px;
+
+    border: 1px solid #999;
+    border-radius: 8px;
+}
+
+.post-form button,
+.country-button{
+    background: #fff;
+    border: 1px solid #999;
+    cursor: pointer;
+}
+
+.post-form button{
+    width: 80px;
+    height: 30px;
+    border-radius: 80px;
+}
+
+.country-select{
+    position: relative;
+    width: 290px;
+    margin: 0 auto;
+}
+
+.country-button{
+    width: 100%;
+    height: 30px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    padding: 0 15px;
+
+    border-radius: 8px;
+}
+
+.country-list{
+    display:none;
+    position:absolute;
+/* 選択ボタンの上に表示 */
+    bottom: calc(100% + 8px);
+    left:0;
+    width:100%;
+    max-height: 250px;
+    overflow-y: auto;
+    background:#fff;
+    border:1px solid #999;
+    border-radius: 8px;
+    z-index:1000;
+    font-size: 12px;
+}
+
+/* 開いた状態 */
+.country-list.is-open{
+    display: block;
+}
+
+.country-item{
+    padding:5px 15px;
+    cursor:pointer;
+}
+
+.country-item:hover{
+    background:#f3f3f3;
+}
+
+.country-divider{
+    height:1px;
+    background:#ddd;
+    margin:5px 0;
+}
+
+.zip-error-text{
+    display: none;
+    align-items: center;
+    gap: 6px;
+
+    color: #c40000;
+    font-size: 12px;
+    margin: 8px 0 0;
+}
+
+.zip-error-text.is-open{
+    display: flex;
+}
+
+/* ② 郵便番号保存後の確認ポップアップ */
+.address-confirm-zip{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.address-confirm-text{
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.address-confirm-btn{
+    display: block;
+    margin-left: auto;
+
+    width: 100px;
+    height: 36px;
+
+    background: #ffd814;
+    border: none;
+    border-radius: 30px;
+
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+
+
 /*  ③ 検索フォーム */
 .search-form{
     display: flex;
@@ -123,6 +358,7 @@
     padding: 0 10px;
     font-size: 16px;
 }
+
 
 /*  ④ 言語変更  */
 .language-wrap{

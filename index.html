@@ -34,10 +34,77 @@
                     <span id="addressMainText" class="nav-line-2">場所を更新する</span>
                 </div>
             </div> 
+
+            <!-- ② お届け先ポップアップ　クリックしたら表示 -->
+            <div id="addressPopup" class="address-popup">
+                <div class="address-popup-header">
+                    <p class="address-title">場所を選択</p>
+                    <span id="closePopup">
+                        <i class="fa-solid fa-xmark"></i>
+                    </span>
+
+                </div>
+
+                <div class="address-popup-body">
+                        <p>お届け先によって配送方法とお届け日が異なります</p>
+                        <a href="../404.html" class="address-login-btn">ログイン（デモ・実際の機能はありません）</a>
+                
+                    <div class="address-divider">または郵便番号を入力</div>
+                    <form class="post-form">
+                        <input type="text">
+                        <span>-</span>
+                        <input type="text">
+                        <button type="submit">保存</button>
+                    </form>
+                    <p id="zipErrorText" class="zip-error-text">
+                        <i class="fa-solid fa-circle-exclamation"></i>
+                        有効な郵便番号を入力してください
+                    </p>
+
+                    <div class="address-divider">または日本国外へ発送する</div>
+                    <div class="country-select">
+                        <button  id="countryButton" class="country-button" type="button">選択する
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div  id="countryList" class="country-list">
+                            <div class="country-item">アメリカ合衆国</div>
+                            <div class="country-item">オーストラリア</div>
+                            <div class="country-item">カナダ</div>
+                            <div class="country-item">シンガポール共和国</div>
+                            <div class="country-item">中華人民共和国</div>
+                            <div class="country-item">香港</div>
+                            <div class="country-divider"></div>
+                            <div class="country-item">アイスランド共和国</div>
+                            <div class="country-item">アイルランド共和国</div>
+                            <div class="country-item">アゼルバイジャン共和国</div>
+                            <div class="country-item">アメリカ合衆国</div>
+                            <div class="country-item">アメリカ領ヴァージン諸島</div>
+                            <div class="country-item">アメリカ領サモア</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ② 郵便番号保存後の確認ポップアップ -->
+            <div id="addressConfirmPopup" class="address-popup">
+                <div class="address-popup-header">
+                    <p class="address-title">設定中のお届け先:</p>
+                    <span id="closeConfirmPopup">
+                        <i class="fa-solid fa-xmark"></i>
+                    </span>
+                </div>
+
+                <div class="address-popup-body">
+                    <p class="address-confirm-zip">
+                    <i class="fa-solid fa-location-dot"></i>
+                        <span id="confirmZipText">490-1106</span>
+                    </p>
+                    <p class="address-confirm-text">選択された地域を使用して、<strong>日本</strong>で入手可能なすべての商品を表示します。</p>
+                    <button id="confirmDoneBtn" type="button" class="address-confirm-btn">完了</button>
+                </div>
+            </div>
         </div>
-        <!-- 
-        ======③ポップアップ作成==============
-        -->
 
         <!--③ 検索フォーム-->
         <form id="searchForm" class="search-form" action="404.html">
@@ -45,7 +112,6 @@
                 <span id="categoryLabel" class="category-label">すべて</span>
                 <i class="fa-solid fa-caret-down down-icon-search"></i>
             </div>
-
             <input type="text" class="search-input" placeholder="学習用デモAmazonで検索">
             <button type="submit" class="search-btn">
                 <i class="fa-solid fa-magnifying-glass"></i>
@@ -189,5 +255,7 @@
             </div>
     </aside>
 
+
+    <script src="js/main.js"></script>
 </body>
 </html>
