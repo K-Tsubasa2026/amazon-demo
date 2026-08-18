@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学習用デモ（PJ-amazon-demo）</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/modern-css-reset/dist/reset.min.css" />
+    <link rel="stylesheet" href="css/style.css">
+    <!-- icon -->
+    <script src="https://kit.fontawesome.com/6f90a8d84f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="demo">
+        <p>※これは学習用に作成したUI模写のデモページです。実際のGoogleとは一切関係がありません。</p>
+    </div>
+
+<!-- 上段ヘッダー -->
+    <header class="header-main">
+
+        <!-- ① amazonロゴ（デモ用） -->
+        <a href="index.html" class="amazon-logo header-hover">
+            <span class="nav-line-1">(練習用模写)</span>
+            <span class="nav-line-2">amazon</span>
+        </a>
+
+        <!-- ② お届け先 -->
+        <div class="address-wrap">
+            <div id="addressButton" class="header-address header-hover">
+                <span id="addressTopText" class="nav-line-1">お届け先: 川口 332-****</span>
+                <div class="address-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span id="addressMainText" class="nav-line-2">場所を更新する</span>
+                </div>
+            </div> 
+        </div>
+        <!-- 
+        ======③ポップアップ作成==============
+        -->
+
+        <!--③ 検索フォーム-->
+        <form id="searchForm" class="search-form" action="">
+            <div id="categoryBox" class="category-box">
+                <span id="categoryLabel" class="category-label">すべて</span>
+                <i class="fa-solid fa-caret-down down-icon-search"></i>
+            </div>
+
+            <input type="text" class="search-input" placeholder="学習用デモAmazonで検索">
+            <button type="submit" class="search-btn">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+
+        <!--④ 言語変更 -->
+        <div class="language-wrap">
+            <div class="language header-hover">
+                <img src="images/Flag_of_Japan.svg" class="nav-line-2 jp-icon" alt="日本国旗">
+                <span class="language-text">JP</span>
+                <i class="fa-solid fa-caret-down down-icon-language"></i>
+            </div>
+        </div>
+
+        <!-- 
+        ======④ポップアップ作成==============
+        -->
+
+
+        <!--⑤ ログイン -->
+        <div class="login-wrap">
+                <div class="login header-hover">
+                    <span class="nav-line-1">こんにちは,ログイン</span>
+
+                    <span class="account-list">
+                    <span class="nav-line-2">アカウント＆リスト</span>
+                    <i class="fa-solid fa-caret-down down-icon-login"></i>
+                    </span>
+                </div>
+        </div>
+
+        <!-- 
+        ======⑤ポップアップ作成==============
+        -->
+
+
+        <!--⑥ 注文-->
+            <a href="../404.html" class="order header-hover">
+                <span class="nav-line-1">返品もこちら</span>
+                <span class="nav-line-2">注文履歴</span>
+            </a>
+
+        <!--⑦ カート-->
+            <a href="../404.html" class="cart header-hover">
+                <img src="images/sozai_cman_jp_20260705124136.svg">
+                <span class="cart-text">カート</span>
+            </a>
+    </header>
+        
+</body>
+</html>
