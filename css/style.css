@@ -217,4 +217,50 @@
     flex-shrink: 0;
 }
 
+.nav-list{
+    cursor: pointer;
+    flex-shrink: 0;
+}
 
+.nav-text{
+    font-size:15px;
+    cursor: pointer;
+    text-decoration: none;
+    color:#fff;
+    display: flex;
+    gap: 10px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.nav-hover{
+    border:1px solid #283649;
+    padding: 3px 3px;
+    border-radius: 2px 2px;
+}
+
+.nav-hover:hover{
+    border:1px solid #fff;
+    padding: 3px 3px;
+    border-radius: 2px 2px;
+
+}
+
+.nav-text-secondary{
+    flex: 0 0 auto;
+    width: calc(100vw - 953px);   /* 画面の実際の幅に応じて縮む(隠れる)ようにする */
+    min-width: 0;
+    max-width: 794px;              /* 元の内容全部が入る幅が上限 */
+    overflow: hidden;
+}
+
+.nav-banner{
+    flex-shrink: 0;   /* 縮小時もバナー自体は潰れず一定サイズを保つ */
+    height: 100%;
+}
+
+.nav-banner img{
+    height: 40px;      /* .header-navの高さ(40px)に合わせる */
+    width: auto;
+    display: block;
+}
