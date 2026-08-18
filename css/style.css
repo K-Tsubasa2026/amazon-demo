@@ -1,0 +1,220 @@
+.demo{
+    background-color: #f49c31;
+    text-align: center;
+    padding: 5px;
+}
+
+
+/* ///上段ヘッダー/// */
+.header-main{
+    height: 60px;
+    background-color: #131921;
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    overflow: visible;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    flex-shrink: 0;
+    gap: 20px;
+}
+
+.header-hover{
+    border:1px solid #131921;
+    padding: 3px 3px;
+    border-radius: 2px 2px;
+    color: #fff;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.header-hover:hover{
+    border:1px solid #fff;
+}
+
+/* nav-line */
+.nav-line-1 {
+    display: block;
+    font-size: 12px;
+}
+
+.nav-line-2 {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/*  ① amazonロゴ（デモ用） */
+.amazon-logo{
+    display: flex;
+    margin-left: 5px;
+    cursor:pointer;
+    color: #fff;
+    flex-shrink: 0;
+    flex-direction: column;
+}
+
+/*  ② お届け先  */
+.address-wrap{
+    flex-shrink: 0;
+}
+.header-address{
+    cursor:pointer;
+}
+
+.address-icon{
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/*  ③ 検索フォーム */
+.search-form{
+    display: flex;
+    flex: 0 0 auto;
+    width: calc(100vw - 740px);   /* 実際の画面幅(vw)に応じて縮小する */
+    height:40px;
+    min-width:340px;               /* 「学習用デモAmazonで検索」が全部見える最低幅 */
+    max-width: 1000px;
+    overflow: hidden;
+}
+
+.category-box{
+    position: relative;
+    min-width:80px;
+    max-width:250px;
+    width:80px;
+    flex-shrink:1;
+    background-color:#ccc;
+
+    display:flex;
+    align-items:center;
+
+    border-radius:4px 0 0 4px;
+    overflow:hidden;
+}
+
+.category-label{
+    position:absolute;
+    left:12px;
+    right:28px;
+
+    color:black;
+    pointer-events:none;
+    font-size:12px;
+
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.down-icon-search{
+    position: absolute;
+    right: 10px;
+    color: black;
+    pointer-events: none;
+}
+
+.search-input{
+    flex: 1 1 auto;
+    min-width: 0;
+    border: none;
+    padding: 0 10px;
+    font-size: 16px;
+}
+
+/*  ④ 言語変更  */
+.language-wrap{
+    position: relative;
+    font-size: 12px;
+    flex-shrink: 0;
+}
+
+.language{
+    display: flex;
+    align-items:center;
+    gap: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+    margin-top:15px;
+}
+
+.jp-icon{
+    width: 15px;
+} 
+
+
+.language-text{
+    font-weight: bold;
+    color: #fff;
+    font-size: 15px;
+}
+
+.down-icon-language{
+    color: #ccc;
+}
+
+/*  ⑤ ログイン  */
+.login-wrap{
+    position: relative;
+    flex-shrink: 0;
+}
+
+.login{
+    cursor: pointer;
+}
+
+.account-list{
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+
+.down-icon-login{
+    color: #ccc;
+}
+
+/*  ⑥ 注文  */
+.order{
+    cursor: pointer;
+}
+
+/*  ⑦ カート  */ 
+.cart{
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+    margin-top: 5px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.cart img{
+    width: 40px;
+    filter: brightness(0) invert(1);   /* アイコン色０黒から１白にする*/
+}
+
+.cart-text{
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+}
+
+
+
+/* ///下段ヘッダー/// */
+.header-nav{
+    background-color: #283649;
+    height: 40px;
+    color:#fff;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin:0;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+
