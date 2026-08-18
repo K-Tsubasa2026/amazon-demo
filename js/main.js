@@ -124,3 +124,16 @@ confirmDoneBtn.addEventListener('click', function() {
 
     addressConfirmPopup.classList.remove('is-open');
 });
+
+// ==============================
+// ③検索フォームのカテゴリー選択処理
+// ==============================
+
+const categoryList = document.getElementById('categoryList');
+const categoryLabel = document.getElementById('categoryLabel');
+
+// カテゴリーを選択したらラベルの表示を選択したカテゴリー名に変更
+categoryList.addEventListener('change', function() {
+    const selectedOption = categoryList.options[categoryList.selectedIndex];
+    categoryLabel.textContent = selectedOption.textContent;
+});
