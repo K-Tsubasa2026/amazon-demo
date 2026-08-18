@@ -179,3 +179,27 @@ loginWrap.addEventListener('mouseenter', function() {
 loginWrap.addEventListener('mouseleave', function() {
     accountPopup.classList.remove('is-open');
 });
+
+// ==============================
+// サイドメニューの開閉処理
+// ==============================
+
+const navButton = document.getElementById('navButton');
+const sideMenu = document.getElementById('sideMenu');
+const sideMenuClose = document.getElementById('sideMenuClose');
+// 暗い背景
+const overlay = document.getElementById('overlay');
+
+// 「すべて」をクリック → サイドメニューを開く
+navButton.addEventListener('click', function() {
+    sideMenu.classList.add('is-open');
+    sideMenuClose.classList.add("active");
+    overlay.classList.add('is-open');
+});
+
+// ×をクリック → サイドメニューを閉じる
+sideMenuClose.addEventListener('click', function() {
+    sideMenu.classList.remove('is-open');
+    sideMenuClose.classList.remove("active");
+    overlay.classList.remove('is-open');
+});
