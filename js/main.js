@@ -159,3 +159,23 @@ languageWrap.addEventListener('mouseenter', function() {
 languageWrap.addEventListener('mouseleave', function() {
     languagePopup.classList.remove('is-open');
 });
+
+// ==============================
+// ⑤ログインポップアップの開閉処理（hover使用）
+// ==============================
+
+const loginWrap = document.querySelector('.login-wrap');
+const accountPopup = document.querySelector('.account-popup');
+
+// マウスが乗ったらポップアップを開く
+loginWrap.addEventListener('mouseenter', function() {
+    const rect = loginWrap.getBoundingClientRect();
+    accountPopup.style.top = rect.bottom + 'px';
+    accountPopup.style.right = (window.innerWidth - rect.right) + 'px';
+    accountPopup.classList.add('is-open');
+});
+
+// マウスが外れたらポップアップを閉じる
+loginWrap.addEventListener('mouseleave', function() {
+    accountPopup.classList.remove('is-open');
+});

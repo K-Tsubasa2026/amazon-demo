@@ -506,6 +506,108 @@
     color: #ccc;
 }
 
+/* popup本体 */
+.account-popup{
+    display:none;
+
+    position:fixed;
+
+    width:540px;
+    background:#fff;
+    color:#333;
+
+    border:1px solid #ccc;
+    border-radius:4px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.3);
+
+    padding:20px 28px;
+    z-index:9999;
+    /* header-mainのnowrapを解除 */
+    white-space: normal;
+}
+
+.account-popup.is-open{
+    display: block;
+}
+
+.account-popup-login{
+    text-align:center;
+}
+
+.account-login-btn{
+    display:block;
+    width:200px;
+    margin:0 auto 10px;
+    padding:10px 0;
+
+    background:#ffd814;
+    border:1px solid #fcd200;
+    border-radius:8px;
+
+    color:#000;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+.account-register-text{
+    margin:0;
+    font-size:12px;
+}
+
+.account-register-text a{
+    color:#007185;
+    text-decoration:underline;
+    cursor:pointer;
+}
+
+.account-popup-divider{
+    height:1px;
+    background:#ddd;
+    margin:18px 0;
+}
+
+.account-popup-content{
+    display:flex;
+    font-size: 12px;
+}
+
+.account-popup-left{
+    width:50%;
+    min-width:0;
+    padding-right:25px;
+}
+
+.account-popup-right{
+    width:50%;
+    min-width:0;
+    padding-left:25px;
+    border-left:1px solid #ddd;
+}
+
+.account-popup h3{
+    margin:0 0 12px;
+    font-weight:bold;
+    cursor:default;
+}
+
+/* リンク */
+.account-popup-left a,
+.account-popup-right a{
+    display:block;
+    margin-bottom:3px;
+
+    color:#333;
+    text-decoration:none;
+    cursor:pointer;
+    font-size:12px;
+}
+
+.account-popup-left a:hover,
+.account-popup-right a:hover{
+    color:#c45500;
+    text-decoration:underline;
+}    
+
 /*  ⑥ 注文  */
 .order{
     cursor: pointer;
