@@ -45,8 +45,8 @@
     font-weight: bold;
 }
 
-/*  ① amazonロゴ（デモ用） */
-.amazon-logo{
+/*  ① ロゴ（デモ用） */
+.Portfolio-logo{
     display: flex;
     margin-left: 5px;
     cursor:pointer;
@@ -310,7 +310,7 @@
     flex: 0 0 auto;
     width: calc(100vw - 740px);   /* 実際の画面幅(vw)に応じて縮小する */
     height:40px;
-    min-width:340px;               /* 「学習用デモAmazonで検索」が全部見える最低幅 */
+    min-width:340px;               /* 「学習用デモPortfolioで検索」が全部見える最低幅 */
     max-width: 1000px;
     overflow: hidden;
 }
